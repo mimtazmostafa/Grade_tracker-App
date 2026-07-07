@@ -19,7 +19,7 @@ class GradeTrackerApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
-      providers: <SingleChildStatelessWidget>[
+      providers: [
         ChangeNotifierProvider<SubjectProvider>(
           create: (_) => SubjectProvider(),
         ),
